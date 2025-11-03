@@ -1,0 +1,6 @@
+.idea
+/.idea/
+/node_modules/
+/beamup.json
+/tester.js
+/beamup.yaml
